@@ -55,7 +55,7 @@ export default class DataService {
                 {
                     name:"Qliro",
                     logo:"assets/images/companies/qliro.png",
-                    when: "October 2022 - October 2025 and February 2026 - Present",
+                    when: "October 2022 - October 2025 and February 2026 - November 2026",
                     location:"Stockholm, Sweden",
                     url:"https://www.qliro.se",
                     title:"Senior Software Engineer",
