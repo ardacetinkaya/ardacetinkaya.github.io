@@ -72,7 +72,7 @@ class App extends Component {
       return (<Contact data={this.state.socialAddresses}/>)
     } else
     {
-      return (<About me={this.state.me} education={this.state.education} other={this.state.other} work={this.state.work} />)
+      return (<About me={this.state.me} education={this.state.education} other={this.state.other} work={this.state.work} certifications={this.state.certifications} />)
     }
   }
 

@@ -125,22 +125,31 @@ export default class DataService {
             ]
         } else if (what ==="me") {
             return `<strong className="h5">Hej</strong>,
-             I’m Arda… I am a software developer; I solve complicated problems in a way that computers can understand so then they provide solutions to <strong>empower people</strong>. Also I help developers to <strong>do their best</strong>. 
+             I’m Arda… I am a software engineer; I solve complicated problems in a way that computers can understand so then they provide solutions to <strong>empower people</strong>. Also I help developers to <strong>do their best</strong>. 
             
 I do analyze, think about the suitable architecture and then implement the necessary approaches. And of course, I do <strong>write “code”</strong>. As I have <strong>passion learning new things</strong>, I always have fun to keep my self up to date.  I have been doing these things for 18 years with a great passion. I did the right and best mistakes… I merge lessons from these mistakes with my experience to provide best solutions. 
 
 So far, <strong>distributed systems, service oriented applications</strong> and enterprise level applications are the main solutions which I am involved in. I try to <strong>contribute all stages of development life-cycle</strong> to create valued and quality solutions. <strong>Software development principles, architectural patterns and agile methodologies</strong> are main topics which I focus in my solutions. I do question deeply on these topics to find most suitable implementation.
 
-<strong>Cloud platforms(Azure, AWS)</strong> are the main parts of the solutions that I worked lately. And also <strong>cloud native platforms and technologies</strong> are in my toolbox. I have been providing suitable and required features within cloud native solutions.
+<strong>Cloud platforms(Azure, AWS)</strong> are the main parts of the solutions that I worked lately. And also <strong>cloud platform agnostic technologies</strong> are in my toolbox. I have been providing suitable and required features within cloud agnostic solutions when it is necessary.
+
+As software engineering evolves, so does the way I work. Recently, <strong>AI, agentic development and agentic platforms</strong> have become part of my learning journey and engineering practices. I enjoy exploring how these capabilities can complement what I already know, help developers and businesses do their best and create more meaningful outcomes.
 
 Mostly I work with Microsoft technology stack; <strong>.NET Platform, Azure...etc.</strong> But as an engineer, I try to involve in every technology which I can create a solution. For desired quality criteria, I always think about alternatives.
+
+Currently, I work as a <strong>Solution Architect at <a href="https://www.swedq.se/?utm_source=ardacetinkaya.dev" target="_blank">SwedQ</a></strong>, where I help clients solve their challenges, build meaningful solutions and create lasting value.
 `;
         } else if(what ==="education"){
-            return `<strong className="h5">Education</strong> - Çankaya Üniversitesi, Turkey - BS, Computer Engineering @ 2002 - 2006`;
+            return `<strong className="h5">Education</strong> 
+            - Çankaya Üniversitesi, Turkey - BS, Computer Engineering @ 2002 - 2006`;
         } else if(what ==="certifications"){
-            return `<strong className="h5">Certifications</strong> - Microsoft Certified: Azure Solutions Architect Expert`;
+            return `<strong className="h5">Certifications</strong> 
+            - Microsoft Certified: Azure Solutions Architect Expert
+            - AWS Certified Solutions Architect - Associate
+            `;
         } else if(what ==="other"){
-            return `<strong className="h5">Other</strong> - Beside these “geek” topics, I like to travel and to explore new places. I like getting to know new people and share experiences. <strong>Listening music ( \\m/ )</strong> takes up a big space in my life. Because of the inner child, I still like doing new things with <strong>“LEGO”</strong>. And sailing is a fun breeze in my life. Maybe I am not a good sport player, but I like playing <strong>basketball</strong> and following <strong>basketball games</strong>.
+            return `<strong className="h5">Other</strong> 
+            - Beside these “geek” topics, I like to travel and to explore new places. I like getting to know new people and share experiences. <strong>Listening music ( \\m/ )</strong> takes up a big space in my life. Because of the inner child, I still like doing new things with <strong>“LEGO”</strong>. And sailing is a fun breeze in my life. Maybe I am not a good sport player, but I like playing <strong>basketball</strong> and following <strong>basketball games</strong>.
             
             I also write blog posts to share my experiences. Have a look at <strong><a href="https://www.minepla.net" target="_blank">https://www.minepla.net</a></strong>`;
         } 

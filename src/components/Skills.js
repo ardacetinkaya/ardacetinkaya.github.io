@@ -29,6 +29,7 @@ class Skills extends Component {
                 <h3 className="mb-3">Certificates</h3>
                 <div className="d-flex flex-row justify-content-center align-items-center text-center">
                     <img src="/assets/images/azureCertificate.png" width="160px" alt="Azure Certificate" />
+                    <img src="/assets/images/awsCertificate.webp" width="160px" alt="AWS Certificate" />
                 </div>
             </div>
         );
